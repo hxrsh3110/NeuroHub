@@ -1,0 +1,10 @@
+{
+    "cloudflare": {
+        "accounts": [
+            {
+                "accountId": "your-account-id-here",
+                "apiToken": "your-api-token-here"
+            }
+        ]
+    }
+}
