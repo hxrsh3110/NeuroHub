@@ -26,4 +26,5 @@ replay_pid*
 application.properties
 application.yml
 .env
-config.js
+config.json
+target/
